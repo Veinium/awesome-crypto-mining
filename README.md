@@ -86,6 +86,7 @@
 - **[Crypto Mining Academy](https://academy.binance.com/en/tag/crypto-mining)** - Educational articles and tutorials on cryptocurrency mining.
 - **[The Ultimate Guide to Crypto Mining](https://www.coindesk.com/learn/crypto-mining-guide)** - A comprehensive guide for beginners and advanced miners.
 - **[Bitcoin Mining Forum](https://bitcointalk.org/)** - A forum dedicated to discussions about Bitcoin mining.
+- **[Merged Mining Explained](https://veinium.org/merge-mining/)** - How merged mining lets miners earn a second coin with the same work, across SHA-256d, Scrypt, KawPow, X11 and Groestl.
 
 ## Community and Forums
 
